@@ -1,0 +1,48 @@
+[
+  {
+    "id": "2026-12-01-training-reel",
+    "date": "2026-12-01",
+    "type": "reel",
+    "pillar": "Training",
+    "lines": ["Winter training rule:", "Gear out tonight.", "[[Out the door in five.]]"],
+    "end": "Run like clockwork.",
+    "alt": [
+      "Animated text on black over a ticking clock: Winter training rule: Gear out tonight. Out the door in five."
+    ],
+    "caption": "Winter workout motivation: make cold, dark mornings easy to start.\n\nThe hardest part of a winter session is the time spent inside deciding.\n\nLay the gear out by the door the night before. Up, dressed, out in five minutes. No window to negotiate.\n\nSend this to the friend you train with in the cold.\n\nRun like clockwork.\n\n#fitnessmotivation #wintertraining #morningworkout #consistency #clockworklifestyle"
+  },
+  {
+    "id": "2026-12-03-mindset",
+    "date": "2026-12-03",
+    "type": "carousel",
+    "pillar": "Mindset",
+    "slides": [
+      {"kind": "quote", "text": "Discipline is boring.\nThat's why it [[works]]."},
+      {"kind": "note", "kicker": "The truth", "title": "No trick. Just repeats.", "body": "No new method, no perfect plan. Results come from running the plain version again and again until it's automatic."},
+      {"kind": "cta", "title": "Send this to someone looking for a [[shortcut]].", "body": "Run like clockwork."}
+    ],
+    "alt": [
+      "Black card: Discipline is boring. That's why it works. Works is in brass.",
+      "Light card: No trick. Just repeats. No new method, no perfect plan. Results come from running the plain version again and again until it's automatic.",
+      "Black card: Send this to someone looking for a shortcut. Run like clockwork."
+    ],
+    "caption": "Self-discipline isn't exciting. Consistency is what builds results.\n\nThe routine that works usually looks dull from the outside. Same workout, same wake time, same first task.\n\nStop hunting for a better plan. Repeat the one you have.\n\nSend this to the friend who keeps looking for a shortcut.\n\nRun like clockwork.\n\n#selfdiscipline #consistency #mindset #habits #clockworklifestyle"
+  },
+  {
+    "id": "2026-12-04-countdown",
+    "date": "2026-12-04",
+    "type": "carousel",
+    "pillar": "Countdown",
+    "slides": [
+      {"kind": "countdown", "label": "days left in 2026", "line": "Every one is a [[rep]].\nCount them."},
+      {"kind": "note", "kicker": "Do the count", "title": "27 days is 27 reps.", "body": "One session, one page, one focus hour a day. By December 31 that's 27 done instead of zero waiting for January."},
+      {"kind": "cta", "title": "What will you do\n[[every day]] until 2027?", "body": "Answer in the comments."}
+    ],
+    "alt": [
+      "Black card with a large number 27: days left in 2026. Every one is a rep. Count them.",
+      "Light card: 27 days is 27 reps. One session, one page, one focus hour a day. By December 31 that's 27 done instead of zero waiting for January.",
+      "Black card: What will you do every day until 2027? Answer in the comments."
+    ],
+    "caption": "27 days left in 2026. A daily habit challenge to finish the year with consistency.\n\nOne workout, one page, one focus hour. Every day until December 31.\n\nThat's 27 reps done before most people even start their resolutions.\n\nWhat will you do every day until 2027? Tell us in the comments.\n\nRun like clockwork.\n\n#habitchallenge #goalsetting #consistency #discipline #clockworklifestyle"
+  }
+]
