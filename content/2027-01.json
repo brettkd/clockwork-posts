@@ -1,0 +1,19 @@
+[
+  {
+    "id": "2027-01-01-countdown",
+    "date": "2027-01-01",
+    "type": "carousel",
+    "pillar": "Countdown",
+    "slides": [
+      {"kind": "countdown", "label": "days left in 2027", "line": "The year is a schedule.\n[[Day one]] is on it."},
+      {"kind": "note", "kicker": "Day one", "title": "364 days is 52 weeks of reps.", "body": "Fifty-two Sundays to plan. Fifty-two weeks to train. Do one small session today and the count starts at one, not zero."},
+      {"kind": "cta", "title": "What's the [[first rep]]\nof your 2027?", "body": "Answer in the comments."}
+    ],
+    "alt": [
+      "Black card with a large number 364: days left in 2027. The year is a schedule. Day one is on it.",
+      "Light card: 364 days is 52 weeks of reps. Fifty-two Sundays to plan. Fifty-two weeks to train. Do one small session today and the count starts at one, not zero.",
+      "Black card: What's the first rep of your 2027? Answer in the comments."
+    ],
+    "caption": "364 days left in 2027. New year goal setting starts with one habit rep on day one.\n\nResolutions are plans. A rep is proof.\n\nOne short session, one page, one focus hour today. The count starts at one, not zero.\n\nWhat's the first rep of your 2027? Tell us in the comments.\n\nRun like clockwork.\n\n#newyeargoals #goalsetting #habits #discipline #clockworklifestyle"
+  }
+]
