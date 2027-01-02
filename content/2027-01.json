@@ -5,9 +5,22 @@
     "type": "carousel",
     "pillar": "Countdown",
     "slides": [
-      {"kind": "countdown", "label": "days left in 2027", "line": "The year is a schedule.\n[[Day one]] is on it."},
-      {"kind": "note", "kicker": "Day one", "title": "364 days is 52 weeks of reps.", "body": "Fifty-two Sundays to plan. Fifty-two weeks to train. Do one small session today and the count starts at one, not zero."},
-      {"kind": "cta", "title": "What's the [[first rep]]\nof your 2027?", "body": "Answer in the comments."}
+      {
+        "kind": "countdown",
+        "label": "days left in 2027",
+        "line": "The year is a schedule.\n[[Day one]] is on it."
+      },
+      {
+        "kind": "note",
+        "kicker": "Day one",
+        "title": "364 days is 52 weeks of reps.",
+        "body": "Fifty-two Sundays to plan. Fifty-two weeks to train. Do one small session today and the count starts at one, not zero."
+      },
+      {
+        "kind": "cta",
+        "title": "What's the [[first rep]]\nof your 2027?",
+        "body": "Answer in the comments."
+      }
     ],
     "alt": [
       "Black card with a large number 364: days left in 2027. The year is a schedule. Day one is on it.",
@@ -15,5 +28,167 @@
       "Black card: What's the first rep of your 2027? Answer in the comments."
     ],
     "caption": "364 days left in 2027. New year goal setting starts with one habit rep on day one.\n\nResolutions are plans. A rep is proof.\n\nOne short session, one page, one focus hour today. The count starts at one, not zero.\n\nWhat's the first rep of your 2027? Tell us in the comments.\n\nRun like clockwork.\n\n#newyeargoals #goalsetting #habits #discipline #clockworklifestyle"
+  },
+  {
+    "id": "2027-01-03-habit-stack",
+    "date": "2027-01-03",
+    "type": "carousel",
+    "pillar": "System",
+    "slides": [
+      {
+        "kind": "cover",
+        "title": "Stack a new habit on an old one.",
+        "body": "Five steps to make it last past week two."
+      },
+      {
+        "kind": "step",
+        "n": 1,
+        "title": "Find your anchor.",
+        "body": "Something you already do every day without thinking. Coffee, shower, lunch, the commute home."
+      },
+      {
+        "kind": "step",
+        "n": 2,
+        "title": "Shrink the new habit.",
+        "body": "Two minutes. One page. Ten squats. Small enough to do on your worst day."
+      },
+      {
+        "kind": "step",
+        "n": 3,
+        "title": "Write the formula.",
+        "body": "\"After I pour the coffee, I write one line.\" One sentence on a sticky note where the anchor happens."
+      },
+      {
+        "kind": "step",
+        "n": 4,
+        "title": "Stage the tools.",
+        "body": "Notebook by the kettle. Mat beside the bed. Remove the setup step before it can stop you."
+      },
+      {
+        "kind": "step",
+        "n": 5,
+        "title": "Stack one at a time.",
+        "body": "Two solid weeks before you add the next habit. One new link in the chain, then another."
+      },
+      {
+        "kind": "close",
+        "title": "Save this. Pick your [[anchor]] today.",
+        "body": "Run like clockwork."
+      }
+    ],
+    "alt": [
+      "Cover slide: Stack a new habit on an old one. Five steps to make it last past week two.",
+      "Step 1: Find your anchor. Something you already do every day without thinking. Coffee, shower, lunch, the commute home.",
+      "Step 2: Shrink the new habit. Two minutes. One page. Ten squats. Small enough to do on your worst day.",
+      "Step 3: Write the formula. After I pour the coffee, I write one line. One sentence on a sticky note where the anchor happens.",
+      "Step 4: Stage the tools. Notebook by the kettle. Mat beside the bed. Remove the setup step before it can stop you.",
+      "Step 5: Stack one at a time. Two solid weeks before you add the next habit. One new link in the chain, then another.",
+      "Closing slide: Save this. Pick your anchor today. Run like clockwork."
+    ],
+    "caption": "Habit stacking: how to build new habits that stick by attaching them to your daily routine.\n\n1. Find your anchor\n2. Shrink the new habit\n3. Write the formula\n4. Stage the tools\n5. Stack one at a time\n\nNew habits fail when they need a new decision every day. Attach them to something you already do and the decision is made.\n\nSave this for your next new habit. Send it to the friend building a 2027 routine.\n\nRun like clockwork.\n\n#habitstacking #habits #routine #newyeargoals #clockworklifestyle"
+  },
+  {
+    "id": "2027-01-04-mindset",
+    "date": "2027-01-04",
+    "type": "carousel",
+    "pillar": "Mindset",
+    "slides": [
+      {
+        "kind": "quote",
+        "text": "Resolutions are loud.\n[[Routines]] are quiet."
+      },
+      {
+        "kind": "note",
+        "kicker": "First Monday",
+        "title": "Skip the speech. Book the week.",
+        "body": "Resolutions get announced. Routines get put on the calendar. Give this week's sessions and focus hours a time today, then let the week run."
+      },
+      {
+        "kind": "cta",
+        "title": "Send this to someone starting their [[first week back]].",
+        "body": "Run like clockwork."
+      }
+    ],
+    "alt": [
+      "Black card: Resolutions are loud. Routines are quiet.",
+      "Light card: Skip the speech. Book the week. Resolutions get announced. Routines get put on the calendar. Give this week's sessions and focus hours a time today, then let the week run.",
+      "Black card: Send this to someone starting their first week back. Run like clockwork."
+    ],
+    "caption": "First Monday of 2027: build a routine, not a resolution.\n\nA resolution is a sentence. A routine is a time on the calendar.\n\nBefore noon today, book this week: the wake time, the sessions, the focus hours. Then stop talking about it and run it.\n\nSend this to the friend starting their first week back.\n\nRun like clockwork.\n\n#mondaymotivation #newyearresolution #routine #discipline #clockworklifestyle"
+  },
+  {
+    "id": "2027-01-05-training-reel",
+    "date": "2027-01-05",
+    "type": "reel",
+    "pillar": "Training",
+    "lines": [
+      "Week one isn't the test.",
+      "Leave some in the tank.",
+      "[[Come back tomorrow.]]"
+    ],
+    "end": "Run like clockwork.",
+    "alt": [
+      "Animated text on black over a ticking clock: Week one isn't the test. Leave some in the tank. Come back tomorrow."
+    ],
+    "caption": "New Year workout motivation: start your training plan at a pace you can repeat.\n\nThe first week back, everyone trains like they have something to prove.\n\nYou don't. Finish each session feeling like you could do a little more. That's the one you'll show up for again tomorrow.\n\nSend this to the friend who went all out on January 2.\n\nRun like clockwork.\n\n#fitnessmotivation #newyearfitness #workoutroutine #consistency #clockworklifestyle"
+  },
+  {
+    "id": "2027-01-07-mindset",
+    "date": "2027-01-07",
+    "type": "carousel",
+    "pillar": "Mindset",
+    "slides": [
+      {
+        "kind": "quote",
+        "text": "Results show up late.\nShow up [[anyway]]."
+      },
+      {
+        "kind": "note",
+        "kicker": "Week one",
+        "title": "The gap is normal.",
+        "body": "Seven days of reps won't show in the mirror or the numbers yet. They show in the log. Judge the first month by sessions done, not by results."
+      },
+      {
+        "kind": "cta",
+        "title": "Send this to someone who's [[one week in]].",
+        "body": "Run like clockwork."
+      }
+    ],
+    "alt": [
+      "Black card: Results show up late. Show up anyway.",
+      "Light card: The gap is normal. Seven days of reps won't show in the mirror or the numbers yet. They show in the log. Judge the first month by sessions done, not by results.",
+      "Black card: Send this to someone who's one week in. Run like clockwork."
+    ],
+    "caption": "Consistency before results: why the first week of a new habit feels like nothing changed.\n\nThe work shows up first. The results show up later.\n\nFor the first month, count sessions, not outcomes. Seven ticks in the log is a good week, whatever the mirror says.\n\nSend this to the friend who's one week into a new habit.\n\nRun like clockwork.\n\n#consistency #habits #selfdiscipline #mindset #clockworklifestyle"
+  },
+  {
+    "id": "2027-01-08-countdown",
+    "date": "2027-01-08",
+    "type": "carousel",
+    "pillar": "Countdown",
+    "slides": [
+      {
+        "kind": "countdown",
+        "label": "days left in 2027",
+        "line": "Week two decides\nmore than [[week one]]."
+      },
+      {
+        "kind": "note",
+        "kicker": "The second week",
+        "title": "357 days. Week one is done.",
+        "body": "The novelty wears off around now. That's when the schedule takes over from the mood. Keep the times you booked and run week two like week one."
+      },
+      {
+        "kind": "cta",
+        "title": "What's the one session\nyou [[won't drop]] this month?",
+        "body": "Answer in the comments."
+      }
+    ],
+    "alt": [
+      "Black card with a large number 357: days left in 2027. Week two decides more than week one.",
+      "Light card: 357 days. Week one is done. The novelty wears off around now. That's when the schedule takes over from the mood. Keep the times you booked and run week two like week one.",
+      "Black card: What's the one session you won't drop this month? Answer in the comments."
+    ],
+    "caption": "357 days left in 2027. A goal setting check-in for week two of your New Year goals.\n\nWeek one runs on excitement. Week two runs on the schedule.\n\nSame wake time. Same booked sessions. Nothing new, nothing skipped.\n\nWhat's the one session you won't drop this month? Tell us in the comments.\n\nRun like clockwork.\n\n#goalsetting #newyeargoals #consistency #discipline #clockworklifestyle"
   }
 ]
